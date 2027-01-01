@@ -11,6 +11,6 @@ permissions:
 jobs:
   renovate:
     name: renovate
-    uses: steled/github-workflows/.github/workflows/renovate.yml@b31c2a20f6ab0d611d516c21b8b8e053bccfd5f5 # v1.0.0
+    uses: steled/github-workflows/.github/workflows/renovate.yml@56f6c079601fda0dd108741e869c6b37700ef76b # v1.0.2
     secrets:
       token: ${{ secrets.RENOVATE_TOKEN }}
